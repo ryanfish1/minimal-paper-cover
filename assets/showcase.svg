@@ -1,0 +1,59 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1400" height="760" viewBox="0 0 1400 760">
+  <defs>
+    <filter id="paper">
+      <feTurbulence type="fractalNoise" baseFrequency="0.85" numOctaves="2" seed="7" result="noise"/>
+      <feColorMatrix in="noise" type="saturate" values="0"/>
+      <feComponentTransfer>
+        <feFuncA type="table" tableValues="0 0.08"/>
+      </feComponentTransfer>
+    </filter>
+  </defs>
+
+  <rect width="1400" height="760" fill="#f5f2ea"/>
+  <rect width="1400" height="760" fill="#ffffff" filter="url(#paper)"/>
+
+  <text x="70" y="72" font-family="Arial, sans-serif" font-size="28" fill="#222">BEFORE</text>
+  <text x="760" y="72" font-family="Arial, sans-serif" font-size="28" fill="#222">AFTER</text>
+
+  <rect x="70" y="110" width="590" height="500" rx="8" fill="#9b9b93"/>
+  <rect x="210" y="180" width="330" height="300" fill="#77776f"/>
+  <rect x="250" y="220" width="250" height="72" fill="#c47a4a"/>
+  <rect x="252" y="310" width="246" height="118" fill="#f2c15a"/>
+  <rect x="278" y="332" width="55" height="55" fill="#5a5a54"/>
+  <rect x="365" y="342" width="42" height="36" fill="#d98245"/>
+  <circle cx="449" cy="355" r="20" fill="#6f7d3a"/>
+  <rect x="100" y="110" width="24" height="500" fill="#343434"/>
+  <rect x="535" y="110" width="34" height="500" fill="#4c4338"/>
+  <circle cx="552" cy="138" r="54" fill="#56673b"/>
+  <rect x="270" y="500" width="22" height="70" fill="#333"/>
+  <rect x="440" y="500" width="22" height="70" fill="#333"/>
+  <rect x="330" y="500" width="10" height="64" fill="#222"/>
+  <ellipse cx="335" cy="564" rx="42" ry="8" fill="#222"/>
+  <text x="315" y="200" font-family="cursive" font-size="40" fill="#f6d25f">Faust</text>
+
+  <rect x="740" y="110" width="590" height="500" rx="8" fill="#fbfaf5"/>
+  <rect x="925" y="270" width="230" height="180" fill="#b5b2a8"/>
+  <rect x="955" y="305" width="175" height="48" fill="#c47a4a"/>
+  <rect x="958" y="370" width="170" height="64" fill="#f2c15a"/>
+  <rect x="1090" y="220" width="9" height="250" fill="#5a554e"/>
+  <path d="M1094 220 C1060 180,1050 150,1075 128 M1094 220 C1130 180,1145 150,1125 128 M1094 220 C1110 170,1100 145,1110 118"
+        fill="none" stroke="#5a554e" stroke-width="5" stroke-linecap="round"/>
+  <circle cx="1074" cy="128" r="15" fill="#6f7d3a"/>
+  <circle cx="1126" cy="128" r="15" fill="#6f7d3a"/>
+  <circle cx="1111" cy="117" r="13" fill="#6f7d3a"/>
+  <rect x="955" y="470" width="12" height="56" fill="#333"/>
+  <rect x="1082" y="470" width="12" height="56" fill="#333"/>
+  <rect x="1020" y="470" width="7" height="52" fill="#222"/>
+  <ellipse cx="1024" cy="522" rx="31" ry="6" fill="#222"/>
+  <text x="992" y="295" font-family="cursive" font-size="32" fill="#f2c15a">Faust</text>
+  <text x="1180" y="555" font-family="cursive" font-size="28" font-style="italic" fill="#424242">ryan</text>
+
+  <line x1="700" y1="110" x2="700" y2="610" stroke="#dedbd2" stroke-width="2"/>
+
+  <text x="70" y="675" font-family="Arial, sans-serif" font-size="22" fill="#4a4a45">
+    dense real scene
+  </text>
+  <text x="760" y="675" font-family="Arial, sans-serif" font-size="22" fill="#4a4a45">
+    small subject · ≤4 colors · paper texture · large whitespace
+  </text>
+</svg>
